@@ -1,0 +1,2 @@
+Welcome to the oss-repo-template wiki!
+My personal project for this class will likely be a large database analysis, specifically tailored towards Wikipedia Articles. I am unaware of other wiki site's information dump formats, but Wikipedia allows users to locally host their entire database as a singular XML file; I plan to parse and convert this file into a semi-readable file directory of txt or other similar files, then perform analysis on aspects of pages, specifically links between pages.
